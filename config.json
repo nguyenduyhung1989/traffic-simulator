@@ -1,6 +1,8 @@
 {
     "urls": [
-        "https://nongnghiepmoitruong.vn/dung-xang-khoang-tu-1-6-2026-d807705.html"
+        "https://nongnghiepmoitruong.vn/tphcm-ky-vong-mua-mua-sam-cuoi-nam-tao-giao-dich-tren-30000-ty-dong-d841049.html",
+        "https://nongnghiepmoitruong.vn/thuc-day-hop-tac-xuat-khau-nong-san-qua-hai-nam-trung-quoc-d841135.html",
+        "https://nongnghiepmoitruong.vn/viet-nam--ao-mo-rong-hop-tac-nong-nghiep-sach-d840935.html"
     ],
     "user_agents": [
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -63,8 +65,8 @@
         ""
     ],
     "url_views_range": [
-        200,
-        300
+        190,
+        210
     ],
     "concurrency": {
         "num_workers": 20

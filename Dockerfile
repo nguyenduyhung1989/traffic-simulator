@@ -9,6 +9,7 @@ WORKDIR /app
 # curl needed for HEALTHCHECK
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
+    libatomic1 \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Python deps first (layer caching)
